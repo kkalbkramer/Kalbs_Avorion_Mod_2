@@ -60,3 +60,11 @@ Settings :
 
 
 Visual Studio might still work, but I(Bubbet) haven't tested it personally.
+
+## NoShieldsOverhaul Mod
+This repository now includes a simple Avorion mod located at `mods/NoShieldsOverhaul` that:
+- Removes shields from ships and stations and boosts hull/armor for survivability.
+- Downgrades entities so Ogonite and Avorion materials are no longer used.
+- Converts shield-related subsystem drops into hull reinforcement equivalents.
+- Hooks weapon fire to consume either stored ammunition items (missiles, shells, etc.) or ship energy for energy weapons.
+- Registers itself through `modinfo.lua`; drop the folder into your `mods/` directory and load it on the server.
